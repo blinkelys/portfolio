@@ -5,9 +5,9 @@ import PortfolioSection from './components/Content.vue'
 import ContactSection from './components/Contact.vue'
 import Navbar from './components/Navbar.vue';
 
-import aboutImage from "./assets/about.jpg";
-import productionImage from "./assets/1.jpg";
-import photographyImage from "./assets/3.jpg";
+import aboutImage from "./assets/about.webp";
+import productionImage from "./assets/1.webp";
+import photographyImage from "./assets/3.webp";
 </script>
 
 <template>
