@@ -4,6 +4,10 @@ import EclipseHero from './components/Hero.vue'
 import PortfolioSection from './components/Content.vue'
 import ContactSection from './components/Contact.vue'
 import Navbar from './components/Navbar.vue';
+
+import aboutImage from "./assets/about.jpg";
+import productionImage from "./assets/1.jpg";
+import photographyImage from "./assets/3.jpg";
 </script>
 
 <template>
@@ -18,7 +22,7 @@ import Navbar from './components/Navbar.vue';
       eyebrow="A LITTLE ABOUT ME"
       title-first="ALWAYS IN"
       title-second="PERSUIT."
-      image="/src/assets/about.jpg"
+      :image="aboutImage"
       image-alt="Concert image"
       image-side="left"
       :paragraphs="[
@@ -34,7 +38,7 @@ import Navbar from './components/Navbar.vue';
       eyebrow="LIGHTING / SYSTEMS / EVENTS"
       title-first="PUSHING THE"
       title-second="LIMITS."
-      image="/src/assets/1.jpg"
+      :image="productionImage"
       image-alt="Live concert production"
       image-side="right"
       :paragraphs="[
@@ -74,7 +78,7 @@ import Navbar from './components/Navbar.vue';
       eyebrow="VISUALS / DESIGN / IDEAS"
       title-first="ALWAYS"
       title-second="EXPLORING."
-      image="/src/assets/3.jpg"
+      :image="photographyImage"
       image-alt="Creative lighting installation"
       image-side="right"
       :paragraphs="[
