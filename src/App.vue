@@ -21,7 +21,7 @@ import photographyImage from "./assets/3.webp";
       category="ABOUT"
       eyebrow="A LITTLE ABOUT ME"
       title-first="ALWAYS IN"
-      title-second="PERSUIT."
+      title-second="PURSUIT."
       :image="aboutImage"
       image-alt="Concert image"
       image-side="left"
